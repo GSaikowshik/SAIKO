@@ -1,0 +1,203 @@
+{
+  "active_scene": "main_menu",
+  "scenes": {
+    "main_menu": {
+      "type": "Column",
+      "style": {
+        "x": 72,
+        "y": 64
+      },
+      "children": [
+        {
+          "type": "Text",
+          "text": "SAIKO ROUTER",
+          "style": {
+            "font_size": 44,
+            "text_color_type": "accent"
+          },
+          "children": []
+        },
+        {
+          "type": "Text",
+          "text": "Pick a scene",
+          "style": {
+            "font_size": 26,
+            "text_color_type": "text"
+          },
+          "children": []
+        },
+        {
+          "type": "Button",
+          "id": "goto_dashboard",
+          "text": "Go To Dashboard",
+          "on_click": {
+            "type": "SCENE",
+            "scene": "dashboard"
+          },
+          "style": {
+            "width": 280,
+            "height": 58,
+            "background_color_type": "button",
+            "border_color_type": "accent",
+            "text_color_type": "text",
+            "border_radius": 12
+          },
+          "children": []
+        },
+        {
+          "type": "Button",
+          "id": "goto_settings",
+          "text": "Open Settings",
+          "on_click": {
+            "type": "SCENE",
+            "scene": "settings"
+          },
+          "style": {
+            "width": 280,
+            "height": 58,
+            "background_color_type": "button",
+            "border_color_type": "accent",
+            "text_color_type": "text",
+            "border_radius": 12
+          },
+          "children": []
+        }
+      ]
+    },
+    "dashboard": {
+      "type": "Column",
+      "style": {
+        "x": 72,
+        "y": 64
+      },
+      "children": [
+        {
+          "type": "Text",
+          "text": "SAIKO SYSTEM DASHBOARD",
+          "style": {
+            "font_size": 34,
+            "text_color_type": "accent"
+          },
+          "children": []
+        },
+        {
+          "type": "Text",
+          "text": "{{time}}",
+          "style": {
+            "font_size": 96,
+            "text_color_type": "text"
+          },
+          "children": []
+        },
+        {
+          "type": "Row",
+          "style": {},
+          "children": [
+            {
+              "type": "StyledButton",
+              "id": "cpu_card",
+              "text": "CPU: {{cpu}}%",
+              "style": {
+                "width": 240,
+                "height": 88,
+                "border_radius": 16
+              },
+              "children": []
+            },
+            {
+              "type": "StyledButton",
+              "id": "ram_card",
+              "text": "RAM: {{ram}}%",
+              "style": {
+                "width": 240,
+                "height": 88,
+                "border_radius": 16
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "Row",
+          "style": {},
+          "children": [
+            {
+              "type": "Button",
+              "id": "back_menu",
+              "text": "Main Menu",
+              "on_click": {
+                "type": "SCENE",
+                "scene": "main_menu"
+              },
+              "style": {
+                "width": 220,
+                "height": 52,
+                "background_color_type": "button",
+                "border_color_type": "accent",
+                "text_color_type": "text",
+                "border_radius": 12
+              },
+              "children": []
+            },
+            {
+              "type": "Button",
+              "id": "theme_btn",
+              "text": "Cycle Theme",
+              "action": "cycle_theme",
+              "plugin_hook": "on_dark_mode_toggle",
+              "style": {
+                "width": 220,
+                "height": 52,
+                "background_color_type": "button",
+                "border_color_type": "accent",
+                "text_color_type": "text",
+                "border_radius": 12
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    "settings": {
+      "type": "Column",
+      "style": {
+        "x": 72,
+        "y": 64
+      },
+      "children": [
+        {
+          "type": "Text",
+          "text": "Settings",
+          "style": {
+            "font_size": 42,
+            "text_color_type": "accent"
+          },
+          "children": []
+        },
+        {
+          "type": "Button",
+          "id": "settings_back",
+          "text": "Back",
+          "on_click": {
+            "type": "SCENE",
+            "scene": "main_menu"
+          },
+          "style": {
+            "width": 220,
+            "height": 52,
+            "background_color_type": "button",
+            "border_color_type": "accent",
+            "text_color_type": "text",
+            "border_radius": 12
+          },
+          "children": []
+        }
+      ]
+    }
+  },
+  "_saiko_meta": {
+    "design_width": 1280,
+    "design_height": 960
+  }
+}

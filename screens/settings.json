@@ -1,0 +1,60 @@
+{
+  "type": "Column",
+  "style": {
+    "x": 80,
+    "y": 80
+  },
+  "children": [
+    {
+      "type": "Text",
+      "text": "Settings Screen",
+      "style": {},
+      "children": []
+    },
+    {
+      "type": "Text",
+      "text": "Global Counter: {{counter}}",
+      "style": {},
+      "children": []
+    },
+    {
+      "type": "Button",
+      "id": "toggle_dark_btn",
+      "text": "Toggle Dark Mode",
+      "on_click": "toggle_theme",
+      "plugin_hook": "on_dark_mode_toggle",
+      "style": {
+        "width": 220,
+        "height": 52,
+        "background_color_type": "button",
+        "border_color_type": "accent",
+        "text_color_type": "text",
+        "border_radius": 12
+      },
+      "children": []
+    },
+    {
+      "type": "Button",
+      "id": "back_btn",
+      "text": "Back",
+      "on_click": {
+        "type": "NAVIGATE",
+        "target": "home"
+      },
+      "plugin_hook": "on_button_click",
+      "style": {
+        "width": 220,
+        "height": 52,
+        "background_color_type": "button",
+        "border_color_type": "accent",
+        "text_color_type": "text",
+        "border_radius": 12
+      },
+      "children": []
+    }
+  ],
+  "_saiko_meta": {
+    "design_width": 1280,
+    "design_height": 960
+  }
+}

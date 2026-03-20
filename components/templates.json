@@ -1,0 +1,36 @@
+{
+  "PrimaryCardButton": {
+    "type": "Button",
+    "style": {
+      "width": 240,
+      "height": 64,
+      "border_radius": 14,
+      "background_color_type": "button",
+      "border_color_type": "accent",
+      "text_color_type": "text",
+      "scale": 1.0
+    },
+    "children": []
+  },
+  "StyledButton": {
+    "style": {
+      "scale": 1.0
+    }
+  },
+  "StyledTextInput": {
+    "style": {
+      "scale": 1.0
+    }
+  },
+  "MobileJoystick": {
+    "type": "VirtualJoystick",
+    "style": {
+      "size": 140,
+      "anchor": "center",
+      "base_color_type": "button",
+      "ring_color_type": "text",
+      "knob_color_type": "accent"
+    },
+    "children": []
+  }
+}

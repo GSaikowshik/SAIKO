@@ -1,0 +1,151 @@
+{
+  "type": "Column",
+  "style": {
+    "x": 72,
+    "y": 64
+  },
+  "children": [
+    {
+      "type": "Text",
+      "text": "SAIKO SYSTEM DASHBOARD",
+      "style": {
+        "font_size": 34,
+        "text_color_type": "accent"
+      },
+      "children": []
+    },
+    {
+      "type": "Text",
+      "text": "{{time}}",
+      "style": {
+        "font_size": 96,
+        "text_color_type": "text"
+      },
+      "children": []
+    },
+    {
+      "type": "Row",
+      "style": {},
+      "children": [
+        {
+          "type": "StyledButton",
+          "id": "cpu_card",
+          "text": "CPU: {{cpu}}%",
+          "style": {
+            "width": 240,
+            "height": 88,
+            "border_radius": 16
+          },
+          "children": []
+        },
+        {
+          "type": "StyledButton",
+          "id": "ram_card",
+          "text": "RAM: {{ram}}%",
+          "style": {
+            "width": 240,
+            "height": 88,
+            "border_radius": 16
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "type": "Text",
+      "text": "App Launcher",
+      "style": {
+        "font_size": 30,
+        "text_color_type": "accent"
+      },
+      "children": []
+    },
+    {
+      "type": "Row",
+      "style": {},
+      "children": [
+        {
+          "type": "PrimaryCardButton",
+          "id": "template_demo_btn",
+          "text": "Template Demo",
+          "plugin_hook": "on_button_click",
+          "children": []
+        },
+        {
+          "type": "Button",
+          "id": "sparkle_btn",
+          "text": "Success Sparkles",
+          "action": "success",
+          "style": {
+            "width": 240,
+            "height": 64,
+            "background_color_type": "button",
+            "border_color_type": "accent",
+            "text_color_type": "text",
+            "border_radius": 14,
+            "scale": 1.0
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "type": "Row",
+      "style": {},
+      "children": [
+        {
+          "type": "Button",
+          "id": "browser_btn",
+          "text": "Open Browser",
+          "on_click": "launch_browser",
+          "plugin_hook": "on_button_click",
+          "style": {
+            "width": 220,
+            "height": 52,
+            "background_color_type": "button",
+            "border_color_type": "accent",
+            "text_color_type": "text",
+            "border_radius": 12
+          },
+          "children": []
+        },
+        {
+          "type": "Button",
+          "id": "notepad_btn",
+          "text": "Open Notepad",
+          "on_click": "launch_notepad",
+          "plugin_hook": "on_button_click",
+          "style": {
+            "width": 220,
+            "height": 52,
+            "background_color_type": "button",
+            "border_color_type": "accent",
+            "text_color_type": "text",
+            "border_radius": 12
+          },
+          "children": []
+        },
+        {
+          "type": "Button",
+          "id": "theme_btn",
+          "text": "Cycle Theme",
+          "action": "cycle_theme",
+          "plugin_hook": "on_dark_mode_toggle",
+          "style": {
+            "width": 220,
+            "height": 52,
+            "background_color_type": "button",
+            "border_color_type": "accent",
+            "text_color_type": "text",
+            "border_radius": 12
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "_saiko_meta": {
+    "design_width": 1280,
+    "design_height": 960
+  }
+}
